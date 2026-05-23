@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project — WebAura</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/project.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav__logo">Web<span>Aura</span></a>
+    <ul class="nav__links">
+      <li><a href="index.html#hero">Home</a></li>
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="index.html#portfolio">Portfolio</a></li>
+    </ul>
+    <div class="nav__contact-group">
+      <a href="tel:01818486486" class="nav__icon-btn" title="Call Us"><i class="fas fa-phone"></i></a>
+      <a href="https://wa.me/message/RCC6DXZBTFCCE1" target="_blank" class="nav__icon-btn whatsapp"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.facebook.com/webaura25" target="_blank" class="nav__icon-btn facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="index.html#contact" class="nav__cta">Contact Us</a>
+    </div>
+    <button class="nav__hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <ul>
+      <li><a href="index.html#hero" class="drawer-link">Home</a></li>
+      <li><a href="index.html#services" class="drawer-link">Services</a></li>
+      <li><a href="index.html#portfolio" class="drawer-link">Portfolio</a></li>
+      <li><a href="index.html#contact" class="drawer-link">Contact</a></li>
+    </ul>
+    <div class="drawer-socials">
+      <a href="tel:01818486486"><i class="fas fa-phone"></i> 01818486486</a>
+      <a href="https://wa.me/message/RCC6DXZBTFCCE1" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      <a href="https://www.facebook.com/webaura25" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT (populated by JS) -->
+  <main id="projectMain">
+    <div class="detail-loading" id="loadingState">
+      <div class="spinner"></div>
+      <p>Loading project…</p>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__logo">Web<span>Aura</span></div>
+      <p>© 2025 WebAura. Crafting the web, one stack at a time.</p>
+      <div class="footer__socials">
+        <a href="https://www.facebook.com/webaura25" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://wa.me/message/RCC6DXZBTFCCE1" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:01818486486"><i class="fas fa-phone"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script src="js/project.js"></script>
+  <script>
+    // Nav hamburger
+    const nav = document.getElementById('nav');
+    const hamburger = document.getElementById('hamburger');
+    const drawer = document.getElementById('mobileDrawer');
+    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 30));
+    hamburger.addEventListener('click', () => { hamburger.classList.toggle('open'); drawer.classList.toggle('open'); });
+    document.querySelectorAll('.drawer-link').forEach(l => l.addEventListener('click', () => { hamburger.classList.remove('open'); drawer.classList.remove('open'); }));
+  </script>
+</body>
+</html>

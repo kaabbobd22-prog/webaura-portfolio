@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WebAura — MERN Stack Web Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav__logo">Web<span>Aura</span></a>
+    <ul class="nav__links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+    </ul>
+    <div class="nav__contact-group">
+      <a href="tel:01818486486" class="nav__icon-btn" title="Call Us"><i class="fas fa-phone"></i></a>
+      <a href="https://wa.me/message/RCC6DXZBTFCCE1" target="_blank" class="nav__icon-btn whatsapp" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.facebook.com/webaura25" target="_blank" class="nav__icon-btn facebook" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#contact" class="nav__cta">Contact Us</a>
+    </div>
+    <button class="nav__hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <ul>
+      <li><a href="#hero" class="drawer-link">Home</a></li>
+      <li><a href="#services" class="drawer-link">Services</a></li>
+      <li><a href="#portfolio" class="drawer-link">Portfolio</a></li>
+      <li><a href="#contact" class="drawer-link">Contact</a></li>
+    </ul>
+    <div class="drawer-socials">
+      <a href="tel:01818486486"><i class="fas fa-phone"></i> 01818486486</a>
+      <a href="https://wa.me/message/RCC6DXZBTFCCE1" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      <a href="https://www.facebook.com/webaura25" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__glow hero__glow--1"></div>
+    <div class="hero__glow hero__glow--2"></div>
+    <div class="hero__content">
+      <div class="hero__badge"><span class="dot"></span> MERN Stack Studio</div>
+      <h1 class="hero__title">
+        We Build<br/>
+        <span class="hero__title--accent">Digital Experiences</span><br/>
+        That Convert
+      </h1>
+      <p class="hero__sub">From idea to deployment — full-stack web applications built with MongoDB, Express, React & Node.js. Fast. Scalable. Beautiful.</p>
+      <div class="hero__actions">
+        <a href="#portfolio" class="btn btn--primary">See Our Work</a>
+        <a href="https://wa.me/message/RCC6DXZBTFCCE1" target="_blank" class="btn btn--ghost"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero__stack-pills">
+      <span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span>
+    </div>
+    <div class="hero__scroll-hint"><span>Scroll</span><div class="scroll-line"></div></div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-label">What We Do</div>
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-sub">End-to-end web solutions crafted with modern technology and sharp design sense.</p>
+    <div class="services__grid">
+      <div class="service-card" data-num="01">
+        <div class="service-card__icon"><i class="fas fa-layer-group"></i></div>
+        <h3>Full-Stack Web Apps</h3>
+        <p>Complete MERN applications — from database architecture to pixel-perfect UI. Scalable and production-ready.</p>
+      </div>
+      <div class="service-card" data-num="02">
+        <div class="service-card__icon"><i class="fas fa-paint-brush"></i></div>
+        <h3>UI/UX Design</h3>
+        <p>Clean, conversion-focused interfaces. We design for users first — aesthetics and usability in perfect balance.</p>
+      </div>
+      <div class="service-card" data-num="03">
+        <div class="service-card__icon"><i class="fas fa-shopping-cart"></i></div>
+        <h3>E-Commerce Solutions</h3>
+        <p>Feature-rich online stores with secure payments, inventory management, and seamless checkout flows.</p>
+      </div>
+      <div class="service-card" data-num="04">
+        <div class="service-card__icon"><i class="fas fa-bolt"></i></div>
+        <h3>Landing Pages</h3>
+        <p>High-converting landing pages that load fast and drive action. Perfect for campaigns, launches, and startups.</p>
+      </div>
+      <div class="service-card" data-num="05">
+        <div class="service-card__icon"><i class="fas fa-mobile-alt"></i></div>
+        <h3>Responsive Development</h3>
+        <p>Every site we build looks and works flawlessly on all devices — mobile, tablet, and desktop.</p>
+      </div>
+      <div class="service-card" data-num="06">
+        <div class="service-card__icon"><i class="fas fa-server"></i></div>
+        <h3>API Development</h3>
+        <p>RESTful APIs built with Express & Node.js. Clean, documented, and ready to power any frontend or mobile app.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio" id="portfolio">
+    <div class="section-label">Our Work</div>
+    <h2 class="section-title">Portfolio</h2>
+    <p class="section-sub">Click any project to see the full details.</p>
+    <div class="portfolio__filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+      <button class="filter-btn" data-filter="webapp">Web App</button>
+      <button class="filter-btn" data-filter="landing">Landing Page</button>
+    </div>
+    <div class="portfolio__grid" id="portfolioGrid"></div>
+    <div class="portfolio__load-more">
+      <button class="btn btn--outline" id="loadMoreBtn">Load More</button>
+      <p class="load-hint" id="loadHint"></p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact__inner">
+      <div class="contact__text">
+        <div class="section-label">Get In Touch</div>
+        <h2>Ready to Build<br/><span>Something Great?</span></h2>
+        <p>Reach out through any channel — we respond fast.</p>
+      </div>
+      <div class="contact__cards">
+        <a href="tel:01818486486" class="contact-card">
+          <div class="contact-card__icon phone"><i class="fas fa-phone"></i></div>
+          <div><div class="contact-card__label">Call Us</div><div class="contact-card__value">01818486486</div></div>
+        </a>
+        <a href="https://wa.me/message/RCC6DXZBTFCCE1" target="_blank" class="contact-card">
+          <div class="contact-card__icon wa"><i class="fab fa-whatsapp"></i></div>
+          <div><div class="contact-card__label">WhatsApp</div><div class="contact-card__value">Message Us</div></div>
+        </a>
+        <a href="https://www.facebook.com/webaura25" target="_blank" class="contact-card">
+          <div class="contact-card__icon fb"><i class="fab fa-facebook-f"></i></div>
+          <div><div class="contact-card__label">Facebook</div><div class="contact-card__value">@webaura25</div></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__logo">Web<span>Aura</span></div>
+      <p>© 2025 WebAura. Crafting the web, one stack at a time.</p>
+      <div class="footer__socials">
+        <a href="https://www.facebook.com/webaura25" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://wa.me/message/RCC6DXZBTFCCE1" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:01818486486"><i class="fas fa-phone"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
